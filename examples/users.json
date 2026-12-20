@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "user-0001",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0002",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0003",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0004",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0005",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0006",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0007",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0008",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0009",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0010",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0011",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0012",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0013",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0014",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0015",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0016",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0017",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0018",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0019",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0020",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0021",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0022",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0023",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0024",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0025",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0026",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0027",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0028",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0029",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0030",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0031",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0032",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0033",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0034",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0035",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0036",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0037",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0038",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0039",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0040",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0041",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0042",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0043",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0044",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0045",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0046",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0047",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0048",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0049",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0050",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0051",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0052",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0053",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0054",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0055",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0056",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0057",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0058",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0059",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0060",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0061",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0062",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0063",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0064",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0065",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0066",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0067",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0068",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0069",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0070",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0071",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0072",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0073",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0074",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0075",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0076",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0077",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0078",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0079",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0080",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0081",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0082",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0083",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0084",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0085",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0086",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0087",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0088",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0089",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0090",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0091",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0092",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0093",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0094",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0095",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0096",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0097",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0098",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0099",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0100",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0101",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0102",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0103",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0104",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0105",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0106",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0107",
+    "version": "1.6.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0108",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0109",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0110",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0111",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0112",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0113",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0114",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0115",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0116",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0117",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0118",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0119",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0120",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0121",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0122",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0123",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0124",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0125",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0126",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0127",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0128",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0129",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0130",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0131",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0132",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0133",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0134",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0135",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0136",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0137",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0138",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0139",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0140",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0141",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0142",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0143",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0144",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0145",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0146",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0147",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0148",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0149",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0150",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0151",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0152",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0153",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0154",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0155",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0156",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0157",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0158",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0159",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0160",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0161",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0162",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0163",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0164",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0165",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0166",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0167",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0168",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0169",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0170",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0171",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0172",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0173",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0174",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0175",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0176",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0177",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0178",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0179",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0180",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0181",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0182",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0183",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0184",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0185",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0186",
+    "version": "1.6.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0187",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0188",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0189",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0190",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0191",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0192",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0193",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0194",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0195",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0196",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0197",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0198",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0199",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0200",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0201",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0202",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0203",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0204",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0205",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0206",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0207",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0208",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0209",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0210",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0211",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0212",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0213",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0214",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0215",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0216",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0217",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0218",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0219",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0220",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0221",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0222",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0223",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0224",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0225",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0226",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0227",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0228",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0229",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0230",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0231",
+    "version": "1.6.2",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0232",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0233",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0234",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0235",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0236",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0237",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0238",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0239",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0240",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0241",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0242",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0243",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0244",
+    "version": "1.6.2",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0245",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0246",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0247",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0248",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0249",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0250",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0251",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0252",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0253",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0254",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0255",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0256",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0257",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0258",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0259",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0260",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0261",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0262",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0263",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0264",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0265",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0266",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0267",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0268",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0269",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0270",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0271",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0272",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0273",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0274",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0275",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0276",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0277",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0278",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0279",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0280",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0281",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0282",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0283",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0284",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0285",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0286",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0287",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0288",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0289",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0290",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0291",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0292",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0293",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0294",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0295",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0296",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0297",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0298",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0299",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0300",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0301",
+    "version": "1.6.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0302",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0303",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0304",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0305",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0306",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0307",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0308",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0309",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0310",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0311",
+    "version": "1.6.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0312",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0313",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0314",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0315",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0316",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0317",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0318",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0319",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0320",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0321",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0322",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0323",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0324",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0325",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0326",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0327",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0328",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0329",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0330",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0331",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0332",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0333",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0334",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0335",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0336",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0337",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0338",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0339",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0340",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0341",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0342",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0343",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0344",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0345",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0346",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0347",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0348",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0349",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0350",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0351",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0352",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0353",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0354",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0355",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0356",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0357",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0358",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0359",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0360",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0361",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0362",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0363",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0364",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0365",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0366",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0367",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0368",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0369",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0370",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0371",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0372",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0373",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0374",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0375",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0376",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0377",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0378",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0379",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0380",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0381",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0382",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0383",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0384",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0385",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0386",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0387",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0388",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0389",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0390",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0391",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0392",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0393",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0394",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0395",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0396",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0397",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0398",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0399",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0400",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0401",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0402",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0403",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0404",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0405",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0406",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0407",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0408",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0409",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0410",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0411",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0412",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0413",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0414",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0415",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0416",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0417",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0418",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0419",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0420",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0421",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0422",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0423",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0424",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0425",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0426",
+    "version": "2.1.4",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0427",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0428",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0429",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0430",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0431",
+    "version": "3.0.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0432",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0433",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0434",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0435",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0436",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0437",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0438",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0439",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0440",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0441",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0442",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0443",
+    "version": "1.10.3",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0444",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0445",
+    "version": "1.7.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0446",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0447",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0448",
+    "version": "1.7.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0449",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0450",
+    "version": "2.0.0",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0451",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0452",
+    "version": "3.0.2",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0453",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0454",
+    "version": "2.10.1",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0455",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0456",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0457",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0458",
+    "version": "2.0.0",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0459",
+    "version": "1.7.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0460",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0461",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0462",
+    "version": "2.4.0",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0463",
+    "version": "2.1.4",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0464",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0465",
+    "version": "1.10.3",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0466",
+    "version": "1.10.3",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0467",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0468",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0469",
+    "version": "2.4.0",
+    "platform": "ios",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0470",
+    "version": "2.0.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0471",
+    "version": "1.6.2",
+    "platform": "ios",
+    "segment": "studio"
+  },
+  {
+    "id": "user-0472",
+    "version": "2.1.4",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0473",
+    "version": "1.6.2",
+    "platform": "android",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0474",
+    "version": "2.10.1",
+    "platform": "ios",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0475",
+    "version": "2.10.1",
+    "platform": "android",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0476",
+    "version": "1.6.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0477",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "writer"
+  },
+  {
+    "id": "user-0478",
+    "version": "2.4.0",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0479",
+    "version": "3.0.2",
+    "platform": "web",
+    "segment": "reader"
+  },
+  {
+    "id": "user-0480",
+    "version": "1.6.2",
+    "platform": "web",
+    "segment": "studio"
+  }
+]

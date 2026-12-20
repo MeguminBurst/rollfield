@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'"
+    />
+    <title>Rollfield · 灰度发布演练</title>
+    <!--css-->
+  </head>
+  <body>
+    <header class="wrap">
+      <div class="brand"><svg viewBox="0 0 48 48" id="logo" aria-hidden="true"></svg>Rollfield</div>
+      <nav>
+        <button class="plain" id="demo">恢复示例</button><button id="download">导出报告 ↓</button
+        ><button class="dark" id="edit">导入与编辑</button>
+      </nav>
+    </header>
+    <main class="wrap">
+      <div class="title">
+        <div>
+          <div class="eyebrow" id="source"></div>
+          <h1>灰度发布演练</h1>
+        </div>
+        <div class="sets" aria-label="候选策略预设">
+          <button id="mixed">组合调整</button><button id="expand">只扩比例</button
+          ><button id="rotate">更换种子</button>
+        </div>
+      </div>
+      <div class="workspace">
+        <section class="card config">
+          <div class="line">
+            <h2>发布规则</h2>
+            <button class="link" id="rules">编辑 JSON ↗</button>
+          </div>
+          <div class="control">
+            <div class="line">
+              <label for="a"><b class="tag">A</b>原策略</label><output for="a" id="pa"></output>
+            </div>
+            <input id="a" type="range" min="0" max="100" step="1" />
+            <dl id="infoA"></dl>
+          </div>
+          <div class="control">
+            <div class="line">
+              <label for="b"><b class="tag b">B</b>候选策略</label><output for="b" id="pb"></output>
+            </div>
+            <input id="b" type="range" min="0" max="100" step="1" />
+            <dl id="infoB"></dl>
+          </div>
+          <div class="risk">
+            <div class="line">
+              <h2>变动预算</h2>
+              <span id="verdict" role="status"></span>
+            </div>
+            <div class="limit">
+              <label for="maxChanged">变动上限</label><span id="changedNote"></span
+              ><input id="maxChanged" inputmode="numeric" placeholder="不限" />
+            </div>
+            <div class="limit">
+              <label for="maxExits">退出上限</label><span id="exitNote"></span
+              ><input id="maxExits" inputmode="numeric" placeholder="不限" />
+            </div>
+            <small>按人数检查。变动人数为新增开启与退出之和。</small>
+          </div>
+        </section>
+        <section class="card matrix">
+          <div class="line">
+            <h2>人群分布</h2>
+            <div id="stable"></div>
+          </div>
+          <div class="totals">
+            <div><span>开启人数　A → B</span><strong id="enabled"></strong></div>
+            <div><span>净变化</span><strong id="net"></strong></div>
+            <div><span>变动人数</span><strong id="changed"></strong></div>
+          </div>
+          <div id="legend"></div>
+          <div id="field" aria-label="用户分布，使用方向键移动选择"></div>
+          <div class="line fieldfoot">
+            <span id="tooltip"></span>
+            <div>
+              <button id="prev" aria-label="上一页">←</button><span id="pager"></span
+              ><button id="next" aria-label="下一页">→</button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section class="card trace" id="trace">
+        <div class="line">
+          <h2>单用户决策</h2>
+          <form id="find">
+            <input id="query" placeholder="输入完整用户 ID" aria-label="用户 ID" /><button>定位</button>
+          </form>
+        </div>
+        <div id="person"></div>
+        <div id="paths"></div>
+      </section>
+      <details class="card notes">
+        <summary>分桶、统计与使用边界</summary>
+        <p>
+          每个圆点代表一条匿名用户记录，按输入顺序展示，每页最多 480
+          人。图例用于突出对应分组。总人数与预算始终按完整样本计算。组合调整会恢复示例策略，只扩比例与更换种子会根据当前原策略生成候选策略。
+        </p>
+        <p>
+          逐级检查三段数字版本、平台和人群，空名单表示不限。符合条件的用户按种子和 ID 落在 0 至 9999
+          号桶。桶号严格小于比例 × 100
+          时开启，比例对符合条件的人群生效。决策提前结束时仍会显示预计算桶号。
+        </p>
+        <p>
+          数据仅在本地处理。请使用匿名合成数据，导出的 JSON
+          包含全部输入与决策。此处的普通分桶哈希仅用于发布演练，不能用于权限或安全控制。
+        </p>
+      </details>
+      <footer>ROLLFIELD　·　LOCAL SIMULATION　/　0.1.0</footer>
+    </main>
+    <dialog id="editor">
+      <div class="line">
+        <h2>人群与策略</h2>
+        <button id="close" class="plain">关闭</button>
+      </div>
+      <p>
+        只使用匿名合成记录。选择 CSV 或 JSON 数组，每人一行，最多 10,000 人。未选择文件时保留当前样本。
+      </p>
+      <label>用户文件　<input type="file" accept=".json,.csv" id="people" /></label>
+      <pre>
+id,version,platform,segment
+user-0001,2.1.0,ios,writer</pre
+      >
+      <div class="editors">
+        <div>
+          <label for="left">A · 原策略</label><textarea id="left" spellcheck="false"></textarea
+          ><button id="saveA">下载 A</button> <button id="readA">导入 A</button
+          ><input hidden type="file" id="fileA" accept=".json" />
+        </div>
+        <div>
+          <label for="right">B · 候选策略</label><textarea id="right" spellcheck="false"></textarea
+          ><button id="saveB">下载 B</button> <button id="readB">导入 B</button
+          ><input hidden type="file" id="fileB" accept=".json" />
+        </div>
+      </div>
+      <p>
+        percent 是 0 至 100 的整数，platforms 和 segments 为空数组时不限。策略下载会使用文本框当前内容。
+      </p>
+      <p id="error" role="alert"></p>
+      <div class="line">
+        <button id="saveUsers">导出当前用户 JSON</button
+        ><button class="dark" id="apply">应用并对比</button>
+      </div>
+    </dialog>
+    <!--app-->
+  </body>
+</html>

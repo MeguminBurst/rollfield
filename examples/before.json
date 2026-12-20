@@ -1,0 +1,10 @@
+{
+  "seed": "notebook-preview",
+  "minVersion": "1.7.0",
+  "platforms": [],
+  "segments": [
+    "reader",
+    "writer"
+  ],
+  "percent": 30
+}
